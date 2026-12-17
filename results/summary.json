@@ -1,0 +1,203 @@
+{
+  "hygiene": {
+    "records": 120795,
+    "years": "2016-2025",
+    "clean": 52930,
+    "clean_pct": 43.8,
+    "f_duplicate": 2071,
+    "f_duplicate_pct": 1.7,
+    "f_no_consideration": 55576,
+    "f_no_consideration_pct": 46.0,
+    "f_nominal": 3847,
+    "f_nominal_pct": 3.2,
+    "f_package": 6422,
+    "f_package_pct": 5.3,
+    "f_no_area": 4884,
+    "f_no_area_pct": 4.0,
+    "paid_records": 61031,
+    "package_share_of_paid_pct": 10.5,
+    "package_deals": 2639,
+    "package_median_lots": 2,
+    "package_max_lots": 23,
+    "paid_dollars_bn": 312.0,
+    "deduped_dollars_bn": 272.8,
+    "dollar_overstatement_pct": 14.4,
+    "median_ppsf_package": 556,
+    "median_ppsf_single": 375
+  },
+  "backtest": {
+    "n_scored": 12896,
+    "raw_nearest": {
+      "median_ape_pct": 30.7,
+      "within_20_pct": 35.3,
+      "over_100_pct": 13.2
+    },
+    "clean_nearest": {
+      "median_ape_pct": 28.6,
+      "within_20_pct": 37.4,
+      "over_100_pct": 12.5
+    },
+    "clean_size_band": {
+      "median_ape_pct": 26.2,
+      "within_20_pct": 40.1,
+      "over_100_pct": 10.7
+    }
+  },
+  "contamination": {
+    "raw_sets_with_flagged_comp_pct": 47.3,
+    "raw_sets_with_package_comp_pct": 29.6,
+    "median_ape_raw_when_contaminated_pct": 33.5,
+    "median_ape_clean_same_subjects_pct": 29.3,
+    "n_contaminated": 6097,
+    "paired_gap_ci95_pts": [
+      4.0,
+      5.2
+    ]
+  },
+  "coverage": {
+    "subjects": 14292,
+    "raw_nearest_valued_pct": 97.4,
+    "clean_nearest_valued_pct": 96.6,
+    "clean_size_band_valued_pct": 90.2
+  },
+  "by_group": {
+    "elevator apartments": {
+      "n_scored": 697,
+      "raw_nearest": {
+        "median_ape_pct": 55.6,
+        "within_20_pct": 23.0,
+        "over_100_pct": 29.4
+      },
+      "clean_nearest": {
+        "median_ape_pct": 52.8,
+        "within_20_pct": 23.1,
+        "over_100_pct": 28.1
+      },
+      "clean_size_band": {
+        "median_ape_pct": 50.1,
+        "within_20_pct": 22.0,
+        "over_100_pct": 26.5
+      }
+    },
+    "garage": {
+      "n_scored": 72,
+      "raw_nearest": {
+        "median_ape_pct": 45.0,
+        "within_20_pct": 26.4,
+        "over_100_pct": 16.7
+      },
+      "clean_nearest": {
+        "median_ape_pct": 40.5,
+        "within_20_pct": 23.6,
+        "over_100_pct": 13.9
+      },
+      "clean_size_band": {
+        "median_ape_pct": 39.9,
+        "within_20_pct": 30.6,
+        "over_100_pct": 15.3
+      }
+    },
+    "industrial": {
+      "n_scored": 351,
+      "raw_nearest": {
+        "median_ape_pct": 36.9,
+        "within_20_pct": 29.3,
+        "over_100_pct": 15.1
+      },
+      "clean_nearest": {
+        "median_ape_pct": 32.5,
+        "within_20_pct": 35.0,
+        "over_100_pct": 9.1
+      },
+      "clean_size_band": {
+        "median_ape_pct": 32.8,
+        "within_20_pct": 35.3,
+        "over_100_pct": 10.3
+      }
+    },
+    "mixed-use": {
+      "n_scored": 2129,
+      "raw_nearest": {
+        "median_ape_pct": 26.4,
+        "within_20_pct": 39.8,
+        "over_100_pct": 8.6
+      },
+      "clean_nearest": {
+        "median_ape_pct": 24.8,
+        "within_20_pct": 41.3,
+        "over_100_pct": 7.8
+      },
+      "clean_size_band": {
+        "median_ape_pct": 22.8,
+        "within_20_pct": 44.8,
+        "over_100_pct": 7.5
+      }
+    },
+    "office": {
+      "n_scored": 338,
+      "raw_nearest": {
+        "median_ape_pct": 45.5,
+        "within_20_pct": 22.5,
+        "over_100_pct": 21.0
+      },
+      "clean_nearest": {
+        "median_ape_pct": 48.5,
+        "within_20_pct": 21.9,
+        "over_100_pct": 20.4
+      },
+      "clean_size_band": {
+        "median_ape_pct": 43.9,
+        "within_20_pct": 21.0,
+        "over_100_pct": 19.2
+      }
+    },
+    "retail": {
+      "n_scored": 906,
+      "raw_nearest": {
+        "median_ape_pct": 38.7,
+        "within_20_pct": 25.8,
+        "over_100_pct": 15.9
+      },
+      "clean_nearest": {
+        "median_ape_pct": 36.5,
+        "within_20_pct": 29.0,
+        "over_100_pct": 11.7
+      },
+      "clean_size_band": {
+        "median_ape_pct": 35.3,
+        "within_20_pct": 28.3,
+        "over_100_pct": 11.3
+      }
+    },
+    "walk-up apartments": {
+      "n_scored": 8403,
+      "raw_nearest": {
+        "median_ape_pct": 29.1,
+        "within_20_pct": 37.0,
+        "over_100_pct": 12.3
+      },
+      "clean_nearest": {
+        "median_ape_pct": 27.2,
+        "within_20_pct": 39.3,
+        "over_100_pct": 12.3
+      },
+      "clean_size_band": {
+        "median_ape_pct": 24.5,
+        "within_20_pct": 42.7,
+        "over_100_pct": 9.8
+      }
+    }
+  },
+  "params": {
+    "k": 5,
+    "lookback_days": 730,
+    "max_miles": 1.0,
+    "min_comps": 3,
+    "size_band": [
+      0.5,
+      2.0
+    ],
+    "nominal_max": 100000,
+    "eval_start": "2023-01-01"
+  }
+}
